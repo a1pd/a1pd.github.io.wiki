@@ -1,1 +1,0 @@
-**Instructions on how to upload a pdf / word document and update the website**
