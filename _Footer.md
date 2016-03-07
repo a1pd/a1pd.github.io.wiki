@@ -1,0 +1,1 @@
+Wiki &copy; [A1 Professional Designs]("http://a1pd.co.nz")
